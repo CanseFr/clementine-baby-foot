@@ -90,7 +90,7 @@ const tournaments = ref([]);
 const loading = ref(false);
 const error = ref('');
 
-const API_URL = 'http://localhost:3000/match'; // à adapter selon ton backend
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000';
 
 const goHome = () => {
   router.push('/');
@@ -101,7 +101,7 @@ const fetchTournaments = async () => {
   error.value = '';
 
   try {
-    const response = await fetch(API_URL);
+    const response = await fetch(`${API_URL}/match`);
 
     if (!response.ok) {
       throw new Error('Impossible de récupérer les tournois.');
