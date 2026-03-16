@@ -112,6 +112,32 @@ npm run start:dev
 http://localhost:3000
 ```
 
+## 7️⃣ Lancer le client en mode développement
+
+### Installer les dépendances
+
+```bash
+cd ui
+npm install
+```
+
+### Depuis la racine du projet
+
+```bash
+npm run start:ui
+```
+
+### Depuis le dossier client
+
+```bash
+cd ui
+npm run dev
+```
+
+Navigateur:
+```
+http://localhost:5173
+```
 ---
 
 ### Réinitialiser complètement la base
