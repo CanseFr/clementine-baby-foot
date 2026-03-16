@@ -188,6 +188,11 @@ docker compose up --build
 [http://localhost:3000/api](http://localhost:3000/api)
 
 
+# FEEDBACK 
+
+Pour résumer, j'avais un objectif de deux heures pour créer un backend et un frontend de gestion de tournois de baby-foot. Même si je n’ai pas tout achevé, j’ai rencontré quelques difficultés qui m’ont fait perdre du temps. Comme je découvrais Vue.js en même temps, j’ai mis en place des éléments simples tout en me référant à la documentation. J’ai également utilisé l’IA pour générer des données variées. Évidemment, en deux heures, il est difficile d’appliquer toutes les bonnes pratiques ou d’optimiser la base de données. Mon but était de montrer ce que je pouvais faire en ce temps limité, mais je suis convaincu qu’avec une journée, j’aurais pu produire quelque chose de bien plus abouti. Enfin, ne tenez pas compte des limites liées à Vue.js, puisque c’était ma première utilisation. Voilà pour mon retour ! Concernant la base de données, j’ai volontairement simplifié au maximum. Certaines relations n’ont pas été implémentées dans un souci de rapidité. Par exemple, dans l’affichage des tournois, on ne remonte que les IDs, car je n’ai pas mis en place les relations permettant de retrouver les noms des joueurs ou des équipes. C’était vraiment pensé comme un "proof of concept" rapide, en deux heures, plutôt qu’une version aboutie. Pour l’utilisation de l’IA, je m’en suis servi pour générer le CSS ainsi qu’un jeu de données complet. Cela m’a fait gagner un temps précieux et m’a permis de me concentrer sur les aspects essentiels de l’implémentation. Bien sûr, je n’ai pas eu le temps d’implémenter certaines fonctionnalités essentielles comme l’authentification, la protection des routes, ou un espace administrateur pour la gestion globale. Ce genre de tâches aurait pris beaucoup plus de temps. J’ai préféré me concentrer sur un backend fonctionnel, un jeu de données affichable, et une vue simple avec des routes, démontrant que j’ai su rapidement utiliser les bases de Vue.
+J'ai mis en place une dockerisation de l'application, mais uniquement en mode développement. En production, j'aurais configuré un environnement plus robuste, incluant un build de l’application front et un serveur NGINX avec un reverse proxy pour gérer les requêtes.
+
 
 ---
 
