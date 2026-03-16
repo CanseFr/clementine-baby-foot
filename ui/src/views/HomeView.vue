@@ -10,6 +10,12 @@
           Retrouve les tournois en cours, découvre les prochaines compétitions
           et accède rapidement aux informations importantes.
         </p>
+
+        <div class="actions">
+          <button class="primary-btn" @click="goToTournament">
+            Voir les tournois
+          </button>
+        </div>
       </div>
     </section>
 
@@ -43,7 +49,13 @@
 </template>
 
 <script setup>
+import { useRouter } from 'vue-router';
 
+const router = useRouter();
+
+const goToTournament = () => {
+  router.push('/tournament');
+};
 </script>
 
 <style scoped>
